@@ -1,0 +1,159 @@
+{
+    "recipe_key": "chicken-tikka",
+    "title": "Chicken Tikka",
+    "servings": 4,
+    "steps": [
+        "Cut 800 g chicken breast or thigh into 2–3 cm bite-sized pieces and pat dry.",
+        "In a large bowl combine 1 cup plain yogurt, 2 tbsp lemon juice, 1 tbsp garlic paste, 1 tbsp ginger paste, 1 tsp garam masala, 1 tsp ground cumin, 1 tsp ground coriander, 1–2 tsp Kashmiri chili powder (or paprika), 1/2 tsp turmeric, 1.5 tsp salt, 2 tbsp oil and 1 tsp crushed kasuri methi. Mix until smooth.",
+        "Add the chicken pieces to the marinade, stir to coat thoroughly, cover and refrigerate for at least 2 hours, preferably 4–8 hours or overnight for best flavor.",
+        "If using wooden skewers, soak 8 skewers in water for 30 minutes. Preheat grill to medium-high (about 220°C / 430°F) or preheat oven to 220°C (convection) and line a baking tray with foil and a wire rack.",
+        "Thread marinated chicken onto skewers, alternating with pieces of 1 medium red onion and 1 medium bell pepper if using. Don’t pack pieces too tightly so heat can circulate.",
+        "Grill or broil the skewers 8–12 minutes, turning once or twice, until edges are lightly charred and internal temperature reaches 75°C (165°F). Optionally baste with 1 tbsp melted butter in the last few minutes for gloss and flavor.",
+        "Remove from heat and let rest for 5 minutes. Slide chicken (and vegetables) off the skewers or serve on skewers.",
+        "Garnish with 2 tbsp chopped fresh cilantro and serve with lemon wedges and mint chutney."
+    ],
+    "ingredients": [
+        {
+            "name": "chicken-breast-or-thigh-boneless",
+            "quantity": "800",
+            "unit": "g",
+            "image_url": "/media/ingredients/chicken-breast-or-thigh-boneless-a425e51b.png",
+            "nutrition": {}
+        },
+        {
+            "name": "plain-yogurt",
+            "quantity": "1",
+            "unit": "cup",
+            "image_url": "/media/ingredients/plain-yogurt-f968672b.png",
+            "nutrition": {}
+        },
+        {
+            "name": "garlic-paste",
+            "quantity": "1",
+            "unit": "tbsp",
+            "image_url": "/media/ingredients/garlic-paste-25f16095.png",
+            "nutrition": {}
+        },
+        {
+            "name": "ginger-paste",
+            "quantity": "1",
+            "unit": "tbsp",
+            "image_url": "/media/ingredients/ginger-paste-464af951.png",
+            "nutrition": {}
+        },
+        {
+            "name": "ground-cumin",
+            "quantity": "1",
+            "unit": "tsp",
+            "image_url": "/media/ingredients/ground-cumin-748c494a.png",
+            "nutrition": {}
+        },
+        {
+            "name": "kashmiri-chili-powder-or-paprika",
+            "quantity": "1-2",
+            "unit": "tsp",
+            "image_url": "/media/ingredients/kashmiri-chili-powder-or-paprika-000db921.png",
+            "nutrition": {}
+        },
+        {
+            "name": "turmeric",
+            "quantity": "1/2",
+            "unit": "tsp",
+            "image_url": "/media/ingredients/turmeric-4a15b690.png",
+            "nutrition": {}
+        },
+        {
+            "name": "oil",
+            "quantity": "2",
+            "unit": "tbsp",
+            "image_url": "/media/ingredients/oil-0299a7e6.png",
+            "nutrition": {}
+        },
+        {
+            "name": "kasuri-methi-dried-fenugreek-leave",
+            "quantity": "1",
+            "unit": "tsp",
+            "image_url": "/media/ingredients/kasuri-methi-dried-fenugreek-leave-10b0a9bb.png",
+            "nutrition": {}
+        },
+        {
+            "name": "butter-optional-for-basting",
+            "quantity": "1",
+            "unit": "tbsp",
+            "image_url": "/media/ingredients/butter-optional-for-basting-04af7164.png",
+            "nutrition": {}
+        },
+        {
+            "name": "red-onion",
+            "quantity": "1",
+            "unit": "medium",
+            "image_url": "/media/ingredients/red-onion-6a1bbac4.png",
+            "nutrition": {}
+        },
+        {
+            "name": "bell-pepper-pepper",
+            "quantity": "1",
+            "unit": "medium",
+            "image_url": "/media/ingredients/bell-pepper-pepper-f0f5cc7d.png",
+            "nutrition": {}
+        },
+        {
+            "name": "wooden-skewer",
+            "quantity": "8",
+            "unit": "pieces",
+            "image_url": "/media/ingredients/wooden-skewer-0e73e586.png",
+            "nutrition": {}
+        },
+        {
+            "name": "fresh-cilantro-for-garnish",
+            "quantity": "2",
+            "unit": "tbsp",
+            "image_url": "/media/ingredients/fresh-cilantro-for-garnish-9bd74f17.png",
+            "nutrition": {}
+        },
+        {
+            "name": "lemon-wedge-to-serve",
+            "quantity": "4",
+            "unit": "pieces",
+            "image_url": "/media/ingredients/lemon-wedge-to-serve-adf4c9e8.png",
+            "nutrition": {}
+        },
+        {
+            "name": "mint-chutney-to-serve",
+            "quantity": "as needed",
+            "unit": "",
+            "image_url": "/media/ingredients/mint-chutney-to-serve-5ff2e526.png",
+            "nutrition": {}
+        },
+        {
+            "name": "lemon-juice",
+            "quantity": "2",
+            "unit": "tbsp",
+            "image_url": "/media/ingredients/lemon-juice-1a39cc52.png",
+            "nutrition": {}
+        },
+        {
+            "name": "ground-cilantro",
+            "quantity": "1",
+            "unit": "tsp",
+            "image_url": "/media/ingredients/ground-cilantro-ebac7ca6.png",
+            "nutrition": {}
+        },
+        {
+            "name": "garam-masala",
+            "quantity": "1",
+            "unit": "tsp",
+            "image_url": "/media/ingredients/garam-masala-8936a498.png",
+            "nutrition": {}
+        },
+        {
+            "name": "salt",
+            "quantity": "1.5",
+            "unit": "tsp",
+            "image_url": "/media/ingredients/salt-52d4c26e.png",
+            "nutrition": {}
+        }
+    ],
+    "nutrition_total": {},
+    "cached": true
+}
